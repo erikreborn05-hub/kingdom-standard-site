@@ -32,7 +32,7 @@ const REVIEW_COUNTRIES = [
   // Southeast Asia
   "PH", "ID",
 ];
-const LOWEST_SALARY = "Under $1,250";
+const LOWEST_SALARY = "$2,000 – $4,000";
 let visitorCountry = "";
 fetch("/cc", { cache: "no-store" })
   .then((r) => (r.ok ? r.text() : ""))
