@@ -990,7 +990,7 @@ h1 .accent {
   justify-content: space-between;
   align-items: center;
   margin-top: auto;
-  padding-top: 24px;
+  padding: 24px 14px 6px 0;
 }
 
 .btn-back {
@@ -1031,7 +1031,6 @@ h1 .accent {
 
   .form-card .step-nav .btn-next {
     padding: 16px 30px;
-    margin-right: 6px;
   }
 }
 
