@@ -1139,6 +1139,13 @@ footer .copyright {
   margin: 0 auto 72px;
   align-items: start;
 }
+
+/* An odd one out on the last row sits centred at the same size as the others. */
+.video-testimonials > .video-testimonial:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+  justify-self: center;
+  width: calc(50% - 14px);
+}
 .video-testimonial {
   border-radius: 12px;
   overflow: hidden;
@@ -1160,6 +1167,10 @@ footer .copyright {
   .video-testimonials {
     grid-template-columns: 1fr;
     max-width: 520px;
+  }
+
+  .video-testimonials > .video-testimonial:last-child:nth-child(odd) {
+    width: 100%;
   }
 }
 
