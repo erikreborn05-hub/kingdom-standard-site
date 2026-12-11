@@ -325,6 +325,7 @@ h1 .accent {
 /* Apply CTA */
 .apply-section {
   padding: 0 24px 80px;
+  scroll-margin-top: 32px;
 }
 
 .video-section + .apply-section {
@@ -1138,6 +1139,12 @@ footer .copyright {
   max-width: 980px;
   margin: 0 auto 72px;
   align-items: start;
+}
+
+/* Apply button between the video testimonials and the screenshots. */
+.testimonials-apply {
+  margin: -24px 0 72px;
+  text-align: center;
 }
 
 /* An odd one out on the last row sits centred at the same size as the others. */

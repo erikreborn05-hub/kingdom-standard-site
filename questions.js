@@ -72,6 +72,15 @@ startBtn.addEventListener("click", () => {
   showStep(0);
 });
 
+// The second apply button, under the video testimonials: opens the form (or leaves
+// it as it is if already started) and takes the visitor up to it.
+document.querySelectorAll("[data-apply]").forEach((btn) =>
+  btn.addEventListener("click", () => {
+    if (form.hidden) startBtn.click();
+    document.getElementById("apply").scrollIntoView({ behavior: "smooth" });
+  })
+);
+
 const answers = {};
 // One ID per visit so the sheet updates a single row as answers come in,
 // instead of adding a new row for every step.
